@@ -1,0 +1,17 @@
+arxiv
+beautifulsoup4
+chromadb
+faiss-cpu
+jupyter
+langchain-community
+langchain-core
+langchain-groq
+langchain-huggingface
+langchain-openai
+langchain-text-splitters
+pymupdf
+pypdf
+python-dotenv
+requests
+sentence-transformers
+wikipedia
