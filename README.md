@@ -28,7 +28,6 @@ python LLMApp.py
 - `AI_LLM_Rahul.ipynb` reads `leph206.pdf`, an NCERT Class 12 Physics chapter. It is not redistributed here: download it from https://ncert.nic.in/textbook.php and save it next to the notebook (or point the loader at any PDF).
 - `AI_test_notebook.ipynb` reads `./Data/AIAYN.pdf`, the paper *Attention Is All You Need*. Download it from https://arxiv.org/pdf/1706.03762 and save it as `Data/AIAYN.pdf`.
 - `LLMApp.py` is a scraper for https://books.toscrape.com that writes `books_data.csv`.
-- `AI_test_notebook.ipynb` also expects a `speech.txt` text file; any text file works.
 
 ## Files
 
@@ -36,4 +35,7 @@ python LLMApp.py
 - `AI_LLM_Rahul.ipynb`
 - `AI_test_notebook.ipynb`
 - `LLMApp.py`
+- `README.md`
 - `books_data.csv`
+- `requirements.txt`
+- `speech.txt`
